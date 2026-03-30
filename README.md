@@ -1,16 +1,37 @@
-## Hi there 👋
+## 👋 Я Вера Спиридонова
 
-<!--
-**testveraspir/testveraspir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python-разработчик** | Санкт-Петербург
 
-Here are some ideas to get you started:
+🔬 15 лет в медицинской диагностике → 🐍 Python-разработка.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Люблю структурировать данные и автоматизировать процессы.
+
+## Мой стек
+
+| Категория | Технологии |
+|-----------|------------|
+| **Backend** | Python, Django, DRF|
+| **Асинхронность** | Celery, Redis |
+| **Базы данных** | PostgreSQL, SQLite |
+| **DevOps** | Docker, docker-compose, GitHub Actions |
+| **Тестирование** | pytest, unittest, coverage |
+| **Документация** | OpenAPI, Swagger, ReDoc |
+
+## Проекты
+
+### [Backend-сервис автоматизации закупок](https://github.com/testveraspir/diplomNetolgoy)
+Сервис для розничной сети с асинхронной обработкой (Celery + Redis), кэшированием ORM, OAuth2, контейнеризацией (Docker) и CI/CD. Импорт прайс-листов и email-уведомления вынесены в фоновые задачи, что позволило разгрузить основной поток запросов.
+
+
+### [API интернет-магазина](https://github.com/testveraspir/shopTestDRF)
+Каталог с категориями, товары с изображениями (3 размера), корзина, документация Swagger.
+
+
+## Контакты
+
+- **Email:** ver-spiridonova@yandex.ru
+- **GitHub:** [testveraspir](https://github.com/testveraspir)
+
+
+
+
